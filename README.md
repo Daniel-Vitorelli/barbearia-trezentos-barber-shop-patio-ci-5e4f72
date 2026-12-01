@@ -1,2 +1,3 @@
-# barbearia-trezentos-barber-shop-patio-ci-5e4f72
-Barbearia em Centro, Sorocaba - site oficial
+# Barbearia Trezentos Barber Shop - Pátio Cianê Shopping Sorocaba
+
+Site gerado com dados publicos do Google Maps.
